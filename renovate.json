@@ -10,12 +10,15 @@
     "dependencies"
   ],
   "timezone": "Europe/Zurich",
+  "postUpdateOptions": [
+    "gomodTidy"
+  ],
   "customManagers": [
     {
       "description": "The hubble-ui-backend image the e2e harness compiles and runs against by default. Not a normal dependency: it must stay in step with the github.com/cilium/hubble-ui/backend module pin, so it is grouped with it below. Deliberately scoped to e2e_test.go only: the E2E matrix in .github/workflows/e2e.yml lists OLDER versions on purpose, and bumping those would collapse the matrix onto one version and silently retire the back-compat coverage. Matrix entries are written as bare tags so this regex cannot match them either way. TestE2EMatrixCoversDefaultPin fails if a bump here leaves the matrix behind.",
       "customType": "regex",
       "managerFilePatterns": [
-        "/^e2e_test\\.go$/"
+        "/^internal/proxy/e2e_test\\.go$/"
       ],
       "matchStrings": [
         "quay\\.io/cilium/hubble-ui-backend:(?<currentValue>v[0-9][^\"\\s]*)"
@@ -45,7 +48,7 @@
       ]
     },
     {
-      "description": "Cilium supplies the flow protos. Pinned to the oldest supported line on purpose (see go.mod), so major bumps are a deliberate support-window decision.",
+      "description": "Cilium supplies the flow protos. Pinned to the oldest supported line on purpose (see go.mod), so moving to a newer minor line is a deliberate support-window decision. separateMinorPatch keeps patch bumps within the pinned line in their own PR, so they are not held hostage by the minor-line jump.",
       "matchPackageNames": [
         "github.com/cilium/cilium"
       ],
@@ -54,7 +57,8 @@
       "labels": [
         "dependencies",
         "protocol-pin"
-      ]
+      ],
+      "separateMinorPatch": true
     },
     {
       "matchManagers": [
