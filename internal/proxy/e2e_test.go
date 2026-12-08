@@ -47,7 +47,7 @@ import (
 
 // defaultBackendImage is the hubble-ui-backend our go.mod is compiled against,
 // and what runs with no override. Keep it in step with the module pin.
-const defaultBackendImage = "quay.io/cilium/hubble-ui-backend:v0.13.5"
+const defaultBackendImage = "quay.io/cilium/hubble-ui-backend:v0.13.7"
 
 // backendImage picks the backend to test against.
 //
