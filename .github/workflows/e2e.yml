@@ -42,10 +42,12 @@ jobs:
                 # support window is a decision. TestE2EMatrixCoversDefaultPin
                 # fails if the two drift apart.
                 include:
+                    - ui: v0.13.7
+                      covers: Cilium 1.21.0-pre.5+ (pre) - not yet in a GA release
                     - ui: v0.13.6
-                      covers: Cilium 1.18.14+, 1.19.8+, 1.20.2+ - newest in the field
+                      covers: Cilium 1.18.14+, 1.19.8+, 1.20.2+, 1.21.0-pre.3-pre.4 - newest in the field
                     - ui: v0.13.5
-                      covers: Cilium 1.18.10-1.18.13, 1.19.4-1.19.7, 1.20.0-1.20.1, 1.21 (pre) - matches the go.mod pin
+                      covers: Cilium 1.18.10-1.18.13, 1.19.4-1.19.7, 1.20.0-1.20.1, 1.21.0-pre.0-pre.2 - matches the go.mod pin
                     - ui: v0.13.3
                       covers: Cilium <=1.17.x, 1.18.0-1.18.9, 1.19.0-1.19.3
         steps:
