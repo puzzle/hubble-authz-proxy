@@ -824,8 +824,9 @@ across the whole window:
 
 | hubble-ui | Shipped by |
 | --- | --- |
-| `v0.13.6` | Cilium 1.18.14+, 1.19.8+, 1.20.2+ — newest in the field |
-| `v0.13.5` | Cilium 1.18.10–1.18.13, 1.19.4–1.19.7, 1.20.0–1.20.1, 1.21 (pre) — the `go.mod` pin |
+| `v0.13.7` | Cilium 1.21.0-pre.5+ (pre) — not yet in a GA release |
+| `v0.13.6` | Cilium 1.18.14+, 1.19.8+, 1.20.2+, 1.21.0-pre.3–pre.4 — newest in the field |
+| `v0.13.5` | Cilium 1.18.10–1.18.13, 1.19.4–1.19.7, 1.20.0–1.20.1, 1.21.0-pre.0–pre.2 — the `go.mod` pin |
 | `v0.13.3` | Cilium ≤1.17.x, 1.18.0–1.18.9, 1.19.0–1.19.3 |
 
 That mapping moves *within* a patch line — 1.19.3 shipped `v0.13.3`, 1.19.4
