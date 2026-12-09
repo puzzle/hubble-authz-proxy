@@ -18,9 +18,9 @@ require (
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sync v0.25.0
 	google.golang.org/protobuf v1.36.12
-	k8s.io/api v0.37.3
-	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.37.3
+	k8s.io/api v0.37.4
+	k8s.io/apimachinery v0.37.4
+	k8s.io/client-go v0.37.4
 	sigs.k8s.io/yaml v1.6.0
 )
 
