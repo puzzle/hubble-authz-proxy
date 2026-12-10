@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.0.1](https://github.com/puzzle/hubble-authz-proxy/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update hubble-ui backend (protocol pin) ([#40](https://github.com/puzzle/hubble-authz-proxy/issues/40)) ([ee39f54](https://github.com/puzzle/hubble-authz-proxy/commit/ee39f5403fc9df7bacda43d2c6f7dc250838ff39))
+* **deps:** update kubernetes to v0.37.4 ([#13](https://github.com/puzzle/hubble-authz-proxy/issues/13)) ([83ec921](https://github.com/puzzle/hubble-authz-proxy/commit/83ec92162674b192fe0fd828f19632fc13450fd0))
+* **deps:** update module github.com/cilium/cilium to v1.21.0-pre.5 ([#42](https://github.com/puzzle/hubble-authz-proxy/issues/42)) ([4f4a649](https://github.com/puzzle/hubble-authz-proxy/commit/4f4a649a592f6aea2a5083ec0d3e3df90b158517))
+* **renovate:** run go mod tidy and follow e2e_test.go into internal/proxy ([#38](https://github.com/puzzle/hubble-authz-proxy/issues/38)) ([2a41cc4](https://github.com/puzzle/hubble-authz-proxy/commit/2a41cc4a27dbde1cdebecb48ae3b168d8f72ee79))
+
 ## [1.0.0](https://github.com/puzzle/hubble-authz-proxy/compare/v0.6.0...v1.0.0) (2026-08-21)
 
 
