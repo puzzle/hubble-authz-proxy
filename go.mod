@@ -13,7 +13,7 @@ go 1.27.4
 // image you deploy, and let the compiler tell you what the upgrade changed.
 require (
 	github.com/cilium/cilium v1.21.0-pre.5
-	github.com/cilium/hubble-ui/backend v0.0.0-20261207124410-19d0c4a1cd2e
+	github.com/cilium/hubble-ui/backend v0.0.0-20261209115300-2e38ec9fae30
 	github.com/prometheus/client_golang v1.25.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/sync v0.25.0
